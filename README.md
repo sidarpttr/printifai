@@ -81,3 +81,9 @@ npm start
 # Background worker process
 npm run worker
 ```
+
+### Pipeline Dashboard Geliştirşlebilir
+![PrintifAI Pipeline Dashboard](https://i.hizliresim.com/d2vrqyc.png)
+
+---
+
