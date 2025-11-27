@@ -1,0 +1,292 @@
+# ========================================
+# PrintifAI - .gitignore
+# ========================================
+
+# ===== Node.js Dependencies =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===== Environment & Config Files =====
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase & Google Cloud credentials
+config/google-service-account.json
+config/firebase-admin-sdk.json
+*-service-account-key.json
+firebase-adminsdk-*.json
+
+# API Keys (backup files)
+*.key
+*.pem
+*.p12
+
+# ===== Logs & Debugging =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ===== Coverage & Testing =====
+lib-cov/
+coverage/
+*.lcov
+.nyc_output/
+.coverage/
+
+# Jest
+jest_*
+.jest/
+
+# ===== Build & Dist Files =====
+build/
+dist/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+
+# ===== Uploads & Media Files =====
+uploads/
+temp/
+tmp/
+*.tmp
+
+# Generated images (keep structure, ignore content)
+uploads/*.png
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.gif
+uploads/*.webp
+uploads/*.svg
+
+# AI generated content
+ai-generated/
+generated-designs/
+
+# ===== Database & Cache =====
+# Redis dumps
+dump.rdb
+*.rdb
+
+# SQLite databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Local database files  
+database.json
+db.json
+
+# ===== IDE & Editor Files =====
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# JetBrains IDEs
+.idea/
+*.swp
+*.swo
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ===== OS Generated Files =====
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===== Package Manager =====
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# npm
+.npm/
+node_modules/
+jspm_packages/
+
+# ===== Deployment & Docker =====
+# Docker
+.dockerignore
+Dockerfile.prod
+docker-compose.override.yml
+
+# Deployment configs
+.deploy/
+deploy.sh
+.deployment/
+
+# Cloud deployment
+.gcloudignore
+.awsignore
+
+# ===== Monitoring & Analytics =====
+# Error tracking
+.sentry-*
+sentry.properties
+
+# Performance monitoring
+newrelic.js
+newrelic_agent.log
+
+# ===== Development Tools =====
+# ESLint cache
+.eslintcache
+
+# Prettier cache  
+.prettiercache
+
+# Stylelint cache
+.stylelintcache
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Webpack
+.webpack/
+
+# Rollup
+.rollup.cache/
+
+# ===== Temporary Files =====
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Lock files (keep package-lock.json, ignore others)
+# yarn.lock
+# pnpm-lock.yaml
+
+# ===== Security & Secrets =====
+# Private keys
+*.key
+*.pem  
+*.p8
+*.p12
+*.pfx
+
+# Certificates
+*.crt
+*.cer
+*.der
+
+# JWT secrets
+jwt-*.json
+
+# OAuth credentials
+oauth-*.json
+client_secret*.json
+
+# ===== Backup Files =====
+*.bak
+*.backup
+*.old
+*.orig
+
+# ===== PrintifAI Specific =====
+# Pipeline data dumps
+pipeline-dump-*.json
+pipeline-backup-*.json
+
+# AI model caches
+.ai-cache/
+ai-models/
+model-cache/
+
+# Queue dumps
+queue-dump-*.json
+redis-backup-*.json
+
+# Performance logs
+performance-*.log
+pipeline-stats-*.json
+
+# Test outputs
+test-uploads/
+test-images/
+test-results/
+
+# ===== Keep Empty Directories =====
+!uploads/.gitkeep
+!temp/.gitkeep
+!logs/.gitkeep
+
+# ===== Documentation Build =====
+docs/build/
+docs/dist/
+.docusaurus/
+
+# ===== Analytics & Metrics =====
+.analytics/
+metrics/
+stats/
+
+# ===== Development Only =====
+# Local config overrides
+config.local.js
+config.development.js
+settings.local.json
+
+# Debug outputs
+debug/
+.debug/
+debug-*.json
+
+# ===== End of .gitignore =====
